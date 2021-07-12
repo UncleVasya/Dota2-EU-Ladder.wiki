@@ -82,6 +82,18 @@ set "DISCORD_BOT_TOKEN=****"
 #### Working with tmux
 ---------------------------------
 
+Create a session for website:
+```
+tmux new -s website
+```
+
+Inside tmux:
+```
+1) gunicorn -b 0.0.0.0:8000 dota2_eu_ladder.wsgi:application
+2) press Ctrl+B to enter commands mode
+3) press 'd' to detach from session
+```
+
 Create a session for dota bot:
 ```
 tmux new -s dota_bot
