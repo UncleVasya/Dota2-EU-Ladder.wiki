@@ -1,8 +1,6 @@
-1. Initial project setup:
+1. Initial project setup (works for home machine):
 
 https://github.com/UncleVasya/Dota2-EU-Ladder/wiki/Initial-project-setup
-
-(works for home machine)
 
 2. Deployment on OpenShift:
 
